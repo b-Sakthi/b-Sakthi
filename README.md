@@ -46,15 +46,15 @@ Live Demo: https://cintic.vercel.app/
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Silentboy07A&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=b-SakthiA&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Silentboy07A&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=b-Sakthi&layout=compact&theme=tokyonight)
 
 ---
 
 ## GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Silentboy07A&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=b-Sakthi&theme=tokyonight)
 
 ---
 
@@ -62,7 +62,7 @@ Live Demo: https://cintic.vercel.app/
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakthi-b-5298aa356/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Silentboy07A)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/b-Sakthi)
 
 ---
 
