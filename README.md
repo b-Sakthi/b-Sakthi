@@ -46,7 +46,7 @@ Live Demo: https://cintic.vercel.app/
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=b-SakthiA&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=b-Sakthi&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=b-Sakthi&layout=compact&theme=tokyonight)
 
