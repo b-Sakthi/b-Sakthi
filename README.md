@@ -120,19 +120,20 @@ A responsive dance school website featuring class information, gallery, academy 
 
 ## Open Source Contributions
 
-Contributing to open-source projects through bug fixes, validation improvements, testing, and feature development.
+Contributing to open-source projects through bug fixes, validation improvements, testing, CI/CD enhancements, and feature development.
 
 | Repository | Contribution | Status |
 |---|---|---|
 | [cluster-api-ipam-provider-in-cluster](https://github.com/kubernetes-sigs/cluster-api-ipam-provider-in-cluster/pull/432) | Declared HTTPS metrics port on manager container | Merged |
-| [Enterprise RAG Engine](https://github.com/CyberAli-eng/enterprise-rag-engine/pull/22) | Implemented Pinecone index dimension validation, descriptive error handling, and 9 passing tests | Merged |
-| [HTTP Release Gate](https://github.com/ppsudipta/HTTP-Release-Gate/pull/201) | Added support for custom HTTP headers through environment variables | Merged |
-| [pyinfra](https://github.com/pyinfra-dev/pyinfra/pull/2300) | Fixed Debian package detection for removed packages | Merged |
+| [Enterprise RAG Engine](YOUR_EXISTING_PR_LINK) | Implemented Pinecone index dimension validation, descriptive error handling, and 9 passing tests | Merged |
+| [HTTP Release Gate](YOUR_EXISTING_PR_LINK) | Added support for custom HTTP headers through environment variables | Merged |
+| [pyinfra](YOUR_EXISTING_PR_LINK) | Fixed Debian package detection for removed packages | Merged |
 | [gitea-mq](https://github.com/Mic92/gitea-mq/pull/165) | Kept Git GC and maintenance in the foreground | Merged |
-| [bondfoundry](https://github.com/esploro-group/bondfoundry/pull/303) | Added validation for scenario shift types and custom shifts | Merged |
+| [bondfoundry](YOUR_EXISTING_PR_LINK) | Added validation for scenario shift types and custom shifts | Merged |
 | [enforra](https://github.com/enforra/enforra/pull/124) | Added Windows CI coverage for build and Python SDK checks | Merged |
+| [enforra](https://github.com/enforra/enforra/pull/158) | Added Windows PowerShell virtual environment creation and activation instructions across six READMEs | Merged |
 
-**7 merged pull requests across open-source repositories.**
+**8 merged pull requests across open-source repositories.**
 
 [View All Contributions](https://sakthib.pages.dev/open-source/)
 
