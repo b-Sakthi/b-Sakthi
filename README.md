@@ -131,6 +131,7 @@ Contributing to open-source projects through bug fixes, validation improvements,
 | [gitea-mq](https://github.com/Mic92/gitea-mq/pull/165) | Kept Git GC and maintenance in the foreground | Merged |
 | [bondfoundry](https://github.com/esploro-group/bondfoundry/pull/303) | Added validation for scenario shift types and custom shifts | Merged |
 | [enforra](https://github.com/enforra/enforra/pull/124) | Added Windows CI coverage for build and Python SDK checks | Merged |
+
 **7 merged pull requests across open-source repositories.**
 
 [View All Contributions](https://sakthib.pages.dev/open-source/)
