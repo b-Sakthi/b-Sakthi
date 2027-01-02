@@ -132,8 +132,9 @@ Contributing to open-source projects through bug fixes, validation improvements,
 | [bondfoundry](YOUR_EXISTING_PR_LINK) | Added validation for scenario shift types and custom shifts | Merged |
 | [enforra](https://github.com/enforra/enforra/pull/124) | Added Windows CI coverage for build and Python SDK checks | Merged |
 | [enforra](https://github.com/enforra/enforra/pull/158) | Added Windows PowerShell virtual environment creation and activation instructions across six READMEs | Merged |
+| [foundry](https://github.com/original-solutions/foundry/pull/3040) | Improved CI concurrency, pending main-branch check handling, and path-based test selection; added regression tests | Merged |
 
-**8 merged pull requests across open-source repositories.**
+**9 merged pull requests across open-source repositories.**
 
 [View All Contributions](https://sakthib.pages.dev/open-source/)
 
